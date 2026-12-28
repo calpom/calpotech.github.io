@@ -1,6 +1,6 @@
 # Weights – Privacy Policy
 
-_Last updated: December 24, 2026_
+_Last updated: December 28, 2026_
 
 Weights is a workout tracker. It is built so that your training data stays yours.
 
@@ -10,7 +10,7 @@ Weights is a workout tracker. It is built so that your training data stays yours
 
 ## Where your data lives
 
-- **On your devices.** Workouts, sets, exercises, routines, rest times, bodyweight, calories and protein you log, progress photos and settings are stored on your iPhone and, if you use it, your Apple Watch.
+- **On your devices.** Workouts, sets, exercises, routines, rest times, bodyweight, calories and protein you log, progress photos, goal physique photos and settings are stored on your iPhone and, if you use it, your Apple Watch.
 - **In your private iCloud.** If iCloud is on, Weights syncs this data through your own private iCloud database (CloudKit) so it appears on your other devices. Apple stores it under your Apple Account; we cannot see or access it. You can turn sync off in Settings → iCloud and data.
 - **Rest alerts** are local notifications scheduled on your iPhone; nothing is sent anywhere.
 - **Widgets.** A small summary (this week's workouts and your next targets) is shared with the Weights widgets on the same device through an App Group. It never leaves your device this way.
@@ -21,6 +21,7 @@ Weights is a workout tracker. It is built so that your training data stays yours
 
 - The **camera** is used only when you take a progress photo. Photos are stored in the app's private storage and your private iCloud, not in your photo library, unless you choose "Save to Photos".
 - **Photo library** access is used only to import a photo you pick, or to save an image you ask to save.
+- **Goal physique photos** are pictures you pick from your photo library to compare with your own. Weights keeps a cropped copy in the app's private storage and, if iCloud sync is on, in your private iCloud. The original in your photo library isn't changed. Weights never puts a goal photo in anything you share, and the Physique lock covers them too.
 - **Face ID / passcode** can lock the Physique tab. Authentication is handled by iOS; Weights never sees your biometric data.
 
 ## Sharing
