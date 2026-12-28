@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>nocturne · privacy</title>
-<meta name="description" content="nocturne's privacy policy: no account, no tracking, no analytics, no ads. your songs stay on your device, or in your own icloud.">
+<title>chorduroy · privacy</title>
+<meta name="description" content="chorduroy's privacy policy: no account, no tracking, no analytics, no ads. your songs stay on your device, or in your own icloud.">
 <style>
   :root {
     --bg: #F5F1EA; --card: #FBF8F3; --ink: #2E2620; --mute: #8A7F73; --rule: #E4DCCF; --accent: #7A5A3C;
@@ -44,40 +44,52 @@
   <header>
     <div class="dots" aria-hidden="true"><span style="background:var(--ochre)"></span><span style="background:var(--sage)"></span><span style="background:var(--rose)"></span></div>
     <h1>privacy</h1>
-    <p class="sub">nocturne · last updated december 25, 2026</p>
+    <p class="sub">chorduroy (formerly chord palette) · last updated december 27, 2026</p>
   </header>
 
   <div class="short">
-    <p>nocturne works offline. there's no account, no ads, no analytics and no tracking, and it shares nothing with anyone. your songs stay on your device, or in your own icloud if you turn on sync. we never see them, and we have no server that could receive them.</p>
+    <p>chorduroy works offline, apart from things that need apple: purchases, icloud sync and looking up a song's title. there's no account, no ads, no analytics and no tracking. your songs stay on your device, or in your own icloud if you turn on sync. the one exception is the title lookup: if you say yes to it, two lines of a song's words go to apple. we never see your songs, and we have no server that could receive them.</p>
   </div>
 
   <h2>what the app keeps, and where</h2>
   <p>everything you make lives inside the app on your device:</p>
   <ul>
-    <li>your songs, lyrics, chords and saved progressions;</li>
+    <li>your songs, lyrics, chords, folders, saved progressions and the drum beats you make;</li>
     <li>recorded takes, and audio files or voice memos you choose to import into a song;</li>
     <li>your settings, such as the key, tempo, instrument and theme.</li>
   </ul>
-  <p>once a day the app also keeps a backup copy of your songs and progressions on this device (the last 10), so a song can't be lost by mistake. takes aren't in these backups. backups never leave the device by themselves.</p>
+  <p>once a day the app also keeps a backup copy of your songs, progressions, beats and folders on this device (the last 10, and the largest older one), so a song can't be lost by mistake. takes aren't in these backups. backups never leave the device by themselves.</p>
   <p>like other app data, all of this can be included in your device's own backup to icloud or a computer, if you use one. that backup is between you and apple.</p>
 
   <h2>icloud sync (studio)</h2>
-  <p>if you have studio and turn on icloud sync, your songs, takes and progressions are copied to your own private icloud database through apple's cloudkit, so they appear on your other devices signed in to the same apple account. that data sits in your icloud account, under apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. we can't read it. you can turn sync off at any time in the app's settings.</p>
+  <p>if you have studio and turn on icloud sync, your songs, takes, progressions, beats and folders are copied to your own private icloud database through apple's cloudkit, so they appear on your other devices signed in to the same apple account. that data sits in your icloud account, under apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. we can't read it. you can turn sync off at any time in the app's settings.</p>
 
   <h2>the home screen widget</h2>
-  <p>if you add the widget, the app writes a small file for it: the title, key and first few chords of your latest song or sketch. the file stays on your device, in a storage area shared only by nocturne and its widget.</p>
+  <p>if you add the widget, the app writes a small file for it: the title, key and first few chords of your latest song or sketch. the file stays on your device, in a storage area shared only by chorduroy, its widget and its share button in safari.</p>
 
   <h2>the microphone</h2>
-  <p>the app asks for the microphone only when you record a take for a song. takes are saved with that song, on your device, or in your own icloud if sync is on. they're never sent anywhere else, and nothing is listened to or analysed.</p>
+  <p>the app uses the microphone for two things: recording and the tuner.</p>
+  <ul>
+    <li><strong>recording:</strong> when you record a take, it's saved on your device, or in your own icloud too if sync is on. if you record out loud with the music playing on an iphone, the app can take the speaker's music back out of the recording. that happens on your device, and the untouched recording is kept there for about 30 days, then deleted.</li>
+    <li><strong>the tuner:</strong> while the tuner page is open, the app listens for the note you play and works out its pitch on your device. it stops when you leave the page. the tuner records nothing and keeps no sound.</li>
+  </ul>
+  <p>apart from your own icloud, sound from the microphone is never sent to us or to anyone else.</p>
 
-  <h2>the camera</h2>
-  <p>the app asks for the camera only when you photograph a chord page to turn it into a song. the picture is read on your device and isn't kept.</p>
+  <h2>songs from a photo or the camera</h2>
+  <p>you can turn a picture of a chord page into a song. the app asks for the camera only when you choose to photograph a page. if you pick a photo or screenshot instead, apple's photo picker gives the app only the pictures you choose. the pictures are read on your device, are never sent anywhere, and the app doesn't keep them.</p>
+
+  <h2>songs from a web page</h2>
+  <p>when you share a page from safari to chorduroy, the app reads the words and chords on that page, on your device. it can only read a page you share with it. only the song you add is kept.</p>
+
+  <h2>looking up a song's title</h2>
+  <p>if a photo or web page doesn't show the song's title, chorduroy can look for it with apple's music search. it asks you first, once. if you say yes, it sends two lines of the song's words to apple, then and for later songs without a title. it doesn't send the picture, the web page, the chords, your recordings, or anything that says who you are. like any website, apple can see your ip address. what apple does with a search is covered by its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+  <p>if you say "not now", nothing is sent. you can turn this on or off at any time in settings › "look songs up online".</p>
 
   <h2>face id and your passcode</h2>
   <p>"delete all data" in settings first asks "are you sure?", then asks for face id, touch id or your device passcode. apple's system checks it on your device and only tells the app yes or no. the app never sees your face, fingerprint or passcode, and nothing about them is stored or sent.</p>
 
   <h2>photos</h2>
-  <p>if you choose "save to photos", the app asks for permission to add an image to your photo library. it can only add pictures; it can't see the photos you already have.</p>
+  <p>if you choose "save to photos", the app asks for permission to add an image to your photo library. that permission only lets it add pictures; it can't look through the photos you already have.</p>
 
   <h2>files you import or export</h2>
   <p>when you import a chord chart or an audio file, the app reads only the file you pick. when you export a pdf, chord chart, midi, audio or text file, the app makes the file on your device and opens apple's share sheet. where it goes next is up to you.</p>
@@ -94,20 +106,20 @@
     <li>no analytics, crash reporting or advertising tools, and no third-party code at all.</li>
     <li>no ads.</li>
     <li>no tracking across apps or websites, and no advertising identifier.</li>
-    <li>no sharing or selling of data. we don't collect any, so there's nothing to share.</li>
+    <li>no selling of data, and none of it comes to us. the only part of a song the app ever sends to a search is the two lines described above, to apple, if you've said yes.</li>
     <li>no location, contacts or other personal data.</li>
   </ul>
 
   <h2>deleting your data</h2>
   <ul>
     <li><strong>one thing at a time:</strong> delete a song, take or progression in the app.</li>
-    <li><strong>everything:</strong> settings › "delete all data". after "are you sure?" and face id or your passcode, it removes every song, progression and take, the backups and your settings. if icloud sync is on, those deletions reach your icloud too. your studio purchase stays with your apple account.</li>
-    <li><strong>the app:</strong> deleting nocturne removes everything it stored on the device, backups and widget data included.</li>
+    <li><strong>everything:</strong> settings › "delete all data". after "are you sure?" and face id or your passcode, it removes every song, folder, progression, beat and take, the backups and your settings. if icloud sync is on, those deletions reach your icloud too. your studio purchase stays with your apple account.</li>
+    <li><strong>the app:</strong> deleting chorduroy removes everything it stored on the device, backups and widget data included.</li>
     <li><strong>icloud:</strong> if you used sync, you can remove the app's icloud data in the settings app: your name › icloud › manage storage (the exact path can vary with your ios version).</li>
   </ul>
 
   <h2>children</h2>
-  <p>the app collects no personal data from anyone, children included.</p>
+  <p>the app never asks for a name, email address, age or any other personal detail, from children or anyone else. the title lookup is off for everyone until someone says yes to it.</p>
 
   <h2>changes</h2>
   <p>if this policy changes, the new version will be posted here with a new date.</p>
@@ -118,7 +130,7 @@
   <h2>contact</h2>
   <p>questions? write to <a href="mailto:calpotech@gmail.com">calpotech@gmail.com</a>.</p>
 
-  <footer>nocturne · just music theory</footer>
+  <footer>chorduroy · just music theory</footer>
 </main>
 </body>
 </html>
