@@ -6,12 +6,45 @@ Weights is a workout tracker. It is built so that your training data stays yours
 
 ## What we collect
 
-**Nothing.** Weights has no accounts, no analytics, no advertising and no tracking. We (the developer) never receive your workouts, photos, bodyweight or any other data, and we have no server that stores them.
+Weights has no accounts, no analytics, no advertising and no tracking.
+
+**If you don't use Claude, we collect nothing.** Your workouts, photos, bodyweight and everything else stay on your devices and in your own iCloud. The app only asks our server whether Claude is available, when you open a page that offers it. That question says nothing about who you are.
+
+**If you turn on Claude,** an optional AI for Weights Pro, some of your training data is sent out to answer you. The next section says exactly what, where it goes and how long it's kept.
+
+## Claude (optional, off until you allow it)
+
+Claude is an AI made by Anthropic. Weights can use it to make or change a plan, suggest a swap for a lift, and write a short weekly coach note. It's for people 18 and over. Nothing below is sent until the app asks and you tap Allow. It asks when you use one of these, until you tap Allow. You can turn it off any time in Settings → Claude, and then nothing more is sent.
+
+**What Anthropic receives**
+
+- What you type, including anything you say about pain or an injury.
+- Your lifts, sets, reps, weights, cardio minutes and dates, and the names of exercises you made yourself.
+- Your plan and your answers about it (days, time, equipment, experience, focus), and the joints and lifts to avoid.
+
+Your photos, bodyweight, workout notes, workout names, name and email are never sent. If you type your name or anything else about yourself, that is sent as part of your words.
+
+Requests go when you ask for a plan, a change or a swap, and about once a week for your coach note.
+
+**How long Anthropic keeps it.** Anthropic processes these requests for us under its commercial terms. It normally deletes them within 30 days. It can keep them longer if the law requires it, or if they are flagged for breaking its usage policy: up to 2 years for the request and up to 7 years for the safety scores. By default Anthropic doesn't train its models on them. See [how long Anthropic keeps data](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data).
+
+**The Weights server.** Requests go through our own server, which runs on Cloudflare. It checks that they come from the real app and from someone with Weights Pro, and passes them on. It never stores or logs what you type, your workouts or Claude's answers. With each request it also receives the following, which Anthropic doesn't get:
+
+- **Apple's signed proof of your purchase.** The proof itself isn't kept. Under a scrambled version of the purchase's number, the server keeps how many requests you made, by day and month, and what they cost us. This is deleted after 100 days without a request.
+- **Your redeem code, if your Pro comes from one.** It's sent instead of Apple's proof, with a random number the app makes for you. The code isn't kept. Under a scrambled version of the random number, the server keeps the same counts as above, and deletes them after 100 days without a request. The number says nothing about who you are.
+- **A key made by your iPhone or iPad** (Apple's App Attest), which shows that this is the real app. The server keeps its public half and a counter, under a scrambled name, and deletes them after 400 days without a request. The key says nothing about who you are.
+- **Your time zone,** so a day's limit starts at your midnight. It isn't kept.
+
+Like any website, the server is reached from your internet address. Cloudflare uses it to deliver the request and to limit abuse. We don't store it.
+
+We use all of this only to answer you, keep to the limits and stop misuse. We don't sell it, use it for advertising or combine it with anything else.
+
+**What stays with you.** Plans and coach notes are kept in the app. The joints and lifts to avoid are saved with your plan on your device and, if iCloud is on, in your own private iCloud, so your other devices avoid them too.
 
 ## Where your data lives
 
 - **On your devices.** Workouts, sets, exercises, routines, rest times, bodyweight, calories and protein you log, progress photos, goal physique photos and settings are stored on your iPhone and, if you use it, your Apple Watch.
-- **In your private iCloud.** If iCloud is on, Weights syncs this data through your own private iCloud database (CloudKit) so it appears on your other devices. Apple stores it under your Apple Account; we cannot see or access it. You can turn sync off in Settings → iCloud and data.
+- **In your private iCloud.** If iCloud is on, Weights syncs this data, and your plan with any joints or lifts to avoid, through your own private iCloud so it appears on your other devices. Apple stores it under your Apple Account; we cannot see or access it. You can turn sync off in Settings → iCloud and data.
 - **Rest alerts** are local notifications scheduled on your iPhone; nothing is sent anywhere.
 - **Widgets.** A small summary (this week's workouts and your next targets) is shared with the Weights widgets on the same device through an App Group. It never leaves your device this way.
 - **Apple Watch.** The iPhone sends the same small summary to your paired Watch, and sets you log on the Watch are sent back to your iPhone, using Apple's WatchConnectivity. When you finish a workout on the Watch alone, the Watch also tells your iPhone, so it can be saved to Health if you turned that on. This stays between your own devices.
@@ -26,21 +59,23 @@ Weights is a workout tracker. It is built so that your training data stays yours
 
 ## Sharing
 
-Nothing is shared unless you tap Share. When you share a card or timelapse (for example to Instagram Stories or Messages), the image goes to the app you choose, under that app's privacy policy.
+Apart from what Claude needs, described above, nothing is shared unless you tap Share. When you share a card or timelapse (for example to Instagram Stories or Messages), the image goes to the app you choose, under that app's privacy policy.
 
 ## Purchases
 
-Weights Pro is sold through the App Store. Apple processes payments; we receive no payment details. Promo codes are checked on your device.
+Weights Pro is sold through the App Store. Apple processes payments; we receive no payment details. If you use Claude, Apple's signed proof of your purchase goes to our server, as described above. Redeem codes are checked on your device. If you use Claude with one, the code also goes to our server, as described above. The code and the random number are saved on your device and, if iCloud is on, in your own private iCloud.
 
 ## Exporting and deleting your data
 
 - Export everything as CSV from Settings → iCloud and data → Export Workouts.
 - Turning Save to Apple Health off stops new saves; what's already in Health stays there. To delete it, open the Health app, then Profile, Apps, Weights. You can also take Weights' permission away there.
-- Delete the app to remove local data. To remove synced data, go to Settings → [your name] → iCloud → Manage Account Storage → Weights and delete its data.
+- Delete the app to remove local data. To remove synced data, go to Settings → [your name] → iCloud → Manage Account Storage → Weights and delete its data. A redeemed code, its random number and the name of the app's key stay in your Keychain after you delete the app, so Pro comes back. The code and number also stay in your iCloud, even with sync off in Weights.
+
+- What the Weights server keeps about your use of Claude is deleted by itself, as described above. It has no name or email on it, so we can't look yours up. Turn Claude off in Settings and nothing new is added.
 
 ## Children
 
-Weights is not directed at children under 13 and collects no personal information from anyone.
+Weights is not directed at children under 13. Claude in Weights is only for people 18 and over.
 
 ## Changes
 
