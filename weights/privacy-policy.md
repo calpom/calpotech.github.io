@@ -37,7 +37,9 @@ Requests go when you ask for a plan, a change or a swap, and about once a week f
 
 Like any website, the server is reached from your internet address. Cloudflare uses it to deliver the request and to limit abuse. We don't store it.
 
-We use all of this only to answer you, keep to the limits and stop misuse. We don't sell it, use it for advertising or combine it with anything else.
+The server also adds up daily totals for everyone together, such as how many requests there were, how many people made them, how many failed and what they cost. They are only numbers: nothing in them says who you are or what you typed. We use these totals to see how much Claude is used and what it costs us, and keep about 70 days of them.
+
+We use everything else above only to answer you, keep to the limits and stop misuse. We don't sell any of it, use it for advertising or combine it with anything else.
 
 **What stays with you.** Plans and coach notes are kept in the app. The joints and lifts to avoid are saved with your plan on your device and, if iCloud is on, in your own private iCloud, so your other devices avoid them too.
 
