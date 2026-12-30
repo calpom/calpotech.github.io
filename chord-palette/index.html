@@ -44,11 +44,11 @@
   <header>
     <div class="dots" aria-hidden="true"><span style="background:var(--ochre)"></span><span style="background:var(--sage)"></span><span style="background:var(--rose)"></span></div>
     <h1>privacy</h1>
-    <p class="sub">chorduroy (formerly chord palette) · last updated december 27, 2026</p>
+    <p class="sub">chorduroy (formerly chord palette) · last updated december 30, 2026</p>
   </header>
 
   <div class="short">
-    <p>chorduroy works offline, apart from things that need apple: purchases, icloud sync and looking up a song's title. there's no account, no ads, no analytics and no tracking. your songs stay on your device, or in your own icloud if you turn on sync. the one exception is the title lookup: if you say yes to it, two lines of a song's words go to apple. we never see your songs, and we have no server that could receive them.</p>
+    <p>chorduroy works offline, apart from things that need apple: purchases, icloud sync, and looking up a song's title or tempo. there's no account, no ads, no analytics and no tracking. your songs stay on your device, or in your own icloud if you turn on sync. two searches go online: what you type in tempo lookup goes to chorduroy's song list in icloud, and if you say yes to looking songs up, a song's title and artist go to that list, or two lines of its words go to apple. we never see your songs, and we have no server of our own.</p>
   </div>
 
   <h2>what the app keeps, and where</h2>
@@ -81,12 +81,16 @@
   <h2>songs from a web page</h2>
   <p>when you share a page from safari to chorduroy, the app reads the words and chords on that page, on your device. it can only read a page you share with it. only the song you add is kept.</p>
 
-  <h2>looking up a song's title</h2>
-  <p>if a photo or web page doesn't show the song's title, chorduroy can look for it with apple's music search. it asks you first, once. if you say yes, it sends two lines of the song's words to apple, then and for later songs without a title. it doesn't send the picture, the web page, the chords, your recordings, or anything that says who you are. like any website, apple can see your ip address. what apple does with a search is covered by its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
-  <p>if you say "not now", nothing is sent. you can turn this on or off at any time in settings › "look songs up online".</p>
+  <h2>looking up a song's tempo</h2>
+  <p>from version 2.8, tempo lookup finds a song's bpm. the most popular songs are in the app. for the rest, what you type is sent to chorduroy's own song list, which apple hosts for us in icloud. it's sent as you type, once you pause. the list holds only song titles, artists and tempos. the app only reads it: your search isn't added to it, and the app doesn't send your name, your songs, your recordings or anything else about you.</p>
+  <p>apple runs icloud, so apple handles the request and can see your ip address. that is covered by apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. if you don't type in tempo lookup, it sends nothing.</p>
 
-  <h2>face id and your passcode</h2>
-  <p>"delete all data" in settings first asks "are you sure?", then asks for face id, touch id or your device passcode. apple's system checks it on your device and only tells the app yes or no. the app never sees your face, fingerprint or passcode, and nothing about them is stored or sent.</p>
+  <h2>looking up a song's title</h2>
+  <p>if a photo or web page doesn't show the song's title, chorduroy can look for it with apple's music search. it asks you first, once. if you say yes, it sends two lines of the song's words to apple, then and for later songs without a title. from version 2.8, that yes also lets it send the title and artist of a song you bring in to chorduroy's song list in icloud, to find its tempo. it doesn't send the picture, the web page, the chords, your recordings, or anything that says who you are. like any website, apple can see your ip address. what apple does with a search is covered by its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+  <p>if you say "not now", none of this is sent. you can turn it on or off at any time in settings › "look songs up online". that switch is for songs you bring in; tempo lookup sends only what you type there.</p>
+
+  <h2>face id, optic id and your passcode</h2>
+  <p>"delete all data" in settings first asks "are you sure?", then asks for face id, touch id, optic id or your device passcode. apple's system checks it on your device and only tells the app yes or no. the app never sees your face, eyes, fingerprint or passcode, and nothing about them is stored or sent.</p>
 
   <h2>photos</h2>
   <p>if you choose "save to photos", the app asks for permission to add an image to your photo library. that permission only lets it add pictures; it can't look through the photos you already have.</p>
@@ -95,7 +99,7 @@
   <p>when you import a chord chart or an audio file, the app reads only the file you pick. when you export a pdf, chord chart, midi, audio or text file, the app makes the file on your device and opens apple's share sheet. where it goes next is up to you.</p>
 
   <h2>purchases and tips</h2>
-  <p>studio (a yearly subscription or a one-time purchase) and the tip jar are in-app purchases handled entirely by apple through the app store. you can cancel the subscription in your apple account at any time. we don't receive your name, email address or payment details. the app only asks apple whether studio is active on your apple account, and until when. a lifetime purchase can also come to you through family sharing. the code field in settings is checked on your device.</p>
+  <p>studio (a one-time purchase) and the tip jar are in-app purchases handled entirely by apple through the app store. we don't receive your name, email address or payment details. the app only asks apple whether studio is active on your apple account. studio can also come to you through family sharing. the code field in settings is checked on your device.</p>
 
   <h2>ratings</h2>
   <p>now and then the app may show apple's own rating prompt. whether you rate, and what you write, goes to apple, not to us.</p>
@@ -106,7 +110,7 @@
     <li>no analytics, crash reporting or advertising tools, and no third-party code at all.</li>
     <li>no ads.</li>
     <li>no tracking across apps or websites, and no advertising identifier.</li>
-    <li>no selling of data, and none of it comes to us. the only part of a song the app ever sends to a search is the two lines described above, to apple, if you've said yes.</li>
+    <li>no selling of data. the only things the app sends to a search are the ones described above: what you type in tempo lookup, and, if you've said yes, a song's title and artist or two lines of its words.</li>
     <li>no location, contacts or other personal data.</li>
   </ul>
 
@@ -119,13 +123,10 @@
   </ul>
 
   <h2>children</h2>
-  <p>the app never asks for a name, email address, age or any other personal detail, from children or anyone else. the title lookup is off for everyone until someone says yes to it.</p>
+  <p>the app never asks for a name, email address, age or any other personal detail, from children or anyone else. looking up songs you bring in is off for everyone until someone says yes to it.</p>
 
   <h2>changes</h2>
   <p>if this policy changes, the new version will be posted here with a new date.</p>
-
-  <h2>credits</h2>
-  <p>in a coming version of this app, song tempos come from <a href="https://getsongbpm.com">GetSongBPM</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. you can change any tempo.</p>
 
   <h2>contact</h2>
   <p>questions? write to <a href="mailto:calpotech@gmail.com">calpotech@gmail.com</a>.</p>
