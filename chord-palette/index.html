@@ -44,11 +44,11 @@
   <header>
     <div class="dots" aria-hidden="true"><span style="background:var(--ochre)"></span><span style="background:var(--sage)"></span><span style="background:var(--rose)"></span></div>
     <h1>privacy</h1>
-    <p class="sub">chorduroy (formerly chord palette) · last updated december 30, 2026</p>
+    <p class="sub">chorduroy (formerly chord palette) · last updated january 1, 2027</p>
   </header>
 
   <div class="short">
-    <p>chorduroy works offline, except for purchases, icloud sync, searches and song lookups. there's no account, no ads, no analytics and no tracking. your songs stay on your device, or in your own icloud if you turn on sync. these searches go online: what you type in tempo lookup or "find a song" goes to chorduroy's song list in icloud. if you search the web for a song's chords, its name goes to google. and if you say yes to looking songs up, a song's title and artist go to our list, or two lines of its words go to apple. we never see your songs, and we have no server of our own.</p>
+    <p>chorduroy works offline, except for purchases, icloud sync, searches, song lookups and, from version 2.9, inviting friends. there's no account, no ads, no analytics and no tracking. your songs stay on your device, or in your own icloud if you turn on sync. these searches go online: what you type in tempo lookup or "find a song" goes to chorduroy's song list in icloud. if you search the web for a song's chords, its name goes to google. and if you say yes to looking songs up, a song's title and artist go to our list, or two lines of its words go to apple. we never see your songs. from version 2.9 we have one small server, only for inviting friends, and no songs, recordings or names go there.</p>
   </div>
 
   <h2>what the app keeps, and where</h2>
@@ -62,7 +62,7 @@
   <p>like other app data, all of this can be included in your device's own backup to icloud or a computer, if you use one. that backup is between you and apple.</p>
 
   <h2>icloud sync (studio)</h2>
-  <p>if you have studio and turn on icloud sync, your songs, takes, progressions, beats and folders are copied to your own private icloud database through apple's cloudkit, so they appear on your other devices signed in to the same apple account. that data sits in your icloud account, under apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. we can't read it. you can turn sync off at any time in the app's settings.</p>
+  <p>if you have studio and turn on icloud sync, your songs, takes, progressions, beats and folders are copied to your own private icloud database through apple's cloudkit, so they appear on your other devices signed in to the same apple account. from version 2.9 the order you put your drum pads in goes to your icloud too. that data sits in your icloud account, under apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>. we can't read it. you can turn sync off at any time in the app's settings.</p>
 
   <h2>the home screen widget</h2>
   <p>if you add the widget, the app writes a small file for it: the title, key and first few chords of your latest song or sketch. the file stays on your device, in a storage area shared only by chorduroy, its widget and its share button in safari.</p>
@@ -93,6 +93,22 @@
   <p>if a photo or web page doesn't show the song's title, chorduroy can look for it with apple's music search. it asks you first, once. if you say yes, it sends two lines of the song's words to apple, then and for later songs without a title. from version 2.8, that yes also lets it send the title and artist of a song you bring in to chorduroy's song list in icloud, to find its tempo. it doesn't send the picture, the web page, the chords, your recordings, or anything that says who you are. like any website, apple can see your ip address. what apple does with a search is covered by its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
   <p>if you say "not now", none of this is sent. you can turn it on or off at any time in settings › "look songs up online". that switch is for songs you bring in; tempo lookup sends only what you type there.</p>
 
+  <h2>inviting friends</h2>
+  <p>from version 2.9 you can invite friends with a code. it's optional, and it's the one part of chorduroy that uses a server of ours. the server runs on cloudflare. it never gets your songs, lyrics, recordings, name or email address.</p>
+  <p><strong>what is sent:</strong></p>
+  <ul>
+    <li>when you open the app, it asks the server whether invites are open. that question has nothing about you in it.</li>
+    <li>when you open "invite friends", when the app is about to show you its one message about it, when you use a friend's code and when you unlock instruments, the app sends apple's signed record of your copy of the app, a random number the app made for this device, and proof from apple that it's the real app. apple's record has an id for your apple account in this app, and the date you first got the app. it doesn't have your name or email address. a friend's code is sent only when you tap "use code" or enter it in the code field on the studio page.</li>
+    <li>after that, the app checks about once a day when you open it, so it can show how many friends have joined. it can check more often while invites are paused and you have a reward waiting.</li>
+    <li>when you unlock instruments, the app sends apple's record of that unlock, once from each device, so the same reward isn't offered twice.</li>
+  </ul>
+  <p><strong>what the server keeps:</strong> scrambled versions of the account id and the device number, never the real ones. with them it keeps your invite code, which scrambled number invited which, which rewards were used, how many requests were made that day, and the public half of the app's security key. it's only used to count friends, hand out rewards and stop cheating. it isn't used for ads or tracking, and we don't sell it.</p>
+  <p><strong>for how long:</strong> scrambled numbers about invitations are deleted two years after the last request from anyone they belong to. the security key is deleted 400 days after its last request. a code from apple that you were given is taken off your record when it's used, or about a day after it runs out. the code itself stays on a list of codes we've already loaded, which doesn't say who had it.</p>
+  <p><strong>deleting it sooner:</strong> send us your invite code at <a href="mailto:calpotech@gmail.com">calpotech@gmail.com</a>. we delete your record and your code. for up to two years we keep only that a friend's code was used, which rewards were had and that the device was used, all scrambled, so a reward can't be claimed twice. your scrambled number also stays in the records of people you invited or who invited you, until those are deleted. the security key isn't tied to you, so it goes after its 400 days.</p>
+  <p><strong>your ip address:</strong> like any server, ours and cloudflare see it when the app connects. we use it for a moment to stop floods of requests, and don't store it.</p>
+  <p><strong>the invite link</strong> opens chorduroy if you have it, or else a page on our website, hosted by github. the page has no cookies, ads or analytics. when that page opens, github can see your ip address and the link you opened, including the friend's code.</p>
+  <p>so the message about inviting friends comes up only once, the app keeps a small "already shown" note on your device and in your own icloud, even if sync is off.</p>
+
   <h2>face id, optic id and your passcode</h2>
   <p>"delete all data" in settings first asks "are you sure?", then asks for face id, touch id, optic id or your device passcode. apple's system checks it on your device and only tells the app yes or no. the app never sees your face, eyes, fingerprint or passcode, and nothing about them is stored or sent.</p>
 
@@ -103,7 +119,7 @@
   <p>when you import a chord chart or an audio file, the app reads only the file you pick. when you export a pdf, chord chart, midi, audio or text file, the app makes the file on your device and opens apple's share sheet. where it goes next is up to you.</p>
 
   <h2>purchases and tips</h2>
-  <p>studio (a one-time purchase) and the tip jar are in-app purchases handled entirely by apple through the app store. we don't receive your name, email address or payment details. the app only asks apple whether studio is active on your apple account. studio can also come to you through family sharing. the code field in settings is checked on your device.</p>
+  <p>studio (a one-time purchase) and the tip jar are in-app purchases handled entirely by apple through the app store. we don't receive your name, email address or payment details. the app asks apple whether studio is active on your apple account. from version 2.9 it also asks about instruments you got by inviting friends or using a friend's code. if you unlock instruments that way, apple's record of that unlock also goes to our invite server (see "inviting friends"). studio can also come to you through family sharing. a studio code is checked on your device. from version 2.9, if the code isn't for studio but could be a friend's invite code, it goes to our invite server.</p>
 
   <h2>ratings</h2>
   <p>now and then the app may show apple's own rating prompt. whether you rate, and what you write, goes to apple, not to us.</p>
@@ -115,14 +131,14 @@
     <li>no ads.</li>
     <li>no tracking across apps or websites, and no advertising identifier.</li>
     <li>no selling of data. the only things the app sends to a search are the ones described above: what you type in tempo lookup and "find a song", the song's name when you search the web for its chords, and, if you've said yes, a song's title and artist or two lines of its words.</li>
-    <li>no location, contacts or other personal data.</li>
+    <li>no location or contacts, and no other personal data apart from what "inviting friends" describes.</li>
   </ul>
 
   <h2>deleting your data</h2>
   <ul>
     <li><strong>one thing at a time:</strong> delete a song, take or progression in the app.</li>
-    <li><strong>everything:</strong> settings › "delete all data". after "are you sure?" and face id or your passcode, it removes every song, folder, progression, beat and take, the backups and your settings. if icloud sync is on, those deletions reach your icloud too. your studio purchase stays with your apple account.</li>
-    <li><strong>the app:</strong> deleting chorduroy removes everything it stored on the device, backups and widget data included.</li>
+    <li><strong>everything:</strong> settings › "delete all data". after "are you sure?" and face id or your passcode, it removes every song, folder, progression, beat and take, the backups and your settings. if icloud sync is on, those deletions reach your icloud too. your studio purchase and any instruments you unlocked stay with your apple account. what our invite server keeps isn't deleted by this: see "inviting friends".</li>
+    <li><strong>the app:</strong> deleting chorduroy removes your songs and everything else it stored on the device, backups and widget data included. the one exception, from version 2.9: if you've used invites, a random number, the name of the app's security key and a note that you took part stay in the device's keychain, so one device can't count as two friends.</li>
     <li><strong>icloud:</strong> if you used sync, you can remove the app's icloud data in the settings app: your name › icloud › manage storage (the exact path can vary with your ios version).</li>
   </ul>
 
